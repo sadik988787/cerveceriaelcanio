@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cervecería El Cañío | Tapas, Craft Beer & Good Vibes</title>
+  <!-- SEO & Meta -->
+  <meta name="description"
+    content="Authentic Spanish Tapas and Craft Beer in the heart of Madrid. Experience the best food and vibes at Cervecería El Cañío.">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+    rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="container nav-wrapper">
+      <div class="logo">EL CAÑÍO</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#booking" class="nav-cta">Book Now</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="mobile-toggle" id="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-container">
+      <div class="hero-content">
+        <span class="hero-subtitle fade-in">Authentic Spanish Experience</span>
+        <h1 class="fade-in delay-1">Welcome to <span class="highlight">Cervecería El Cañío</span></h1>
+        <p class="fade-in delay-2">Crafting moments with exceptional Food, Drinks & Great Vibes.</p>
+        <div class="hero-btns fade-in delay-3">
+          <a href="#menu" class="btn btn-primary">Discover Menu</a>
+          <a href="#booking" class="btn btn-secondary">Reserve a Table</a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="mouse"></div>
+    </div>
+  </header>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <div class="container grid-2">
+      <div class="about-text scroll-reveal">
+        <span class="section-tag">Since 1995</span>
+        <h2>The Spirit of Tradition</h2>
+        <p>Cervecería El Cañío isn't just a restaurant; it's a piece of Madrid's soul. Founded on the principle that
+          food brings people together, we have spent decades perfecting the art of the Tapa and the pour of a perfect
+          Lager.</p>
+        <p>Our kitchen celebrates local ingredients and traditional recipes, served with a modern twist that keeps the
+          vibe fresh and the flavors bold.</p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="stat-number">25+</span>
+            <span class="stat-text">Years</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">50k+</span>
+            <span class="stat-text">Guests</span>
+          </div>
+        </div>
+      </div>
+      <div class="about-image scroll-reveal delay-1">
+        <div class="image-zoom-container">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&q=80&w=1000"
+            alt="Authentic Restaurant Vibe">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section -->
+  <section id="gallery" class="section bg-dark">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Visual Feast</span>
+        <h2 class="scroll-reveal">Our Atmosphere</h2>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item scroll-reveal"><img
+            src="https://images.unsplash.com/photo-1528605248644-14dd04cb21c7?auto=format&fit=crop&q=80&w=800"
+            alt="Dining Area"></div>
+        <div class="gallery-item scroll-reveal delay-1"><img
+            src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=800"
+            alt="Cocktails"></div>
+        <div class="gallery-item scroll-reveal delay-2"><img
+            src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800"
+            alt="Grilled Octopus"></div>
+        <div class="gallery-item scroll-reveal delay-3"><img
+            src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&q=80&w=800"
+            alt="Dessert Platter"></div>
+        <div class="gallery-item scroll-reveal"><img
+            src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&q=80&w=800"
+            alt="Bar Counter"></div>
+        <div class="gallery-item scroll-reveal delay-1"><img
+            src="https://images.unsplash.com/photo-1535958636474-b021ee887b13?auto=format&fit=crop&q=80&w=800"
+            alt="Cold Beer"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="section">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="section-tag">Tastes of Spain</span>
+        <h2 class="scroll-reveal">The Menu</h2>
+      </div>
+
+      <div class="menu-tabs scroll-reveal">
+        <button class="menu-tab active" data-target="tapas">Tapas</button>
+        <button class="menu-tab" data-target="mains">Mains</button>
+        <button class="menu-tab" data-target="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-container scroll-reveal">
+        <!-- Tapas -->
+        <div class="menu-grid active" id="tapas">
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Iberian Ham Platter</h4>
+              <p>Hand-cut 100% acorn-fed Iberian ham.</p>
+            </div>
+            <span class="menu-price">$22.00</span>
+          </div>
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Gambas al Ajillo</h4>
+              <p>Fresh prawns sautéed with garlic and chili.</p>
+            </div>
+            <span class="menu-price">$14.50</span>
+          </div>
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Patatas Bravas</h4>
+              <p>Spicy tomato sauce and creamy alioli.</p>
+            </div>
+            <span class="menu-price">$8.50</span>
+          </div>
+        </div>
+        <!-- Mains -->
+        <div class="menu-grid" id="mains">
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Classic Seafood Paella</h4>
+              <p>Rich saffron rice with mussels, squid, and king prawns.</p>
+            </div>
+            <span class="menu-price">$24.00</span>
+          </div>
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Galician Style Octopus</h4>
+              <p>Boiled octopus with paprika, salt, and olive oil.</p>
+            </div>
+            <span class="menu-price">$26.00</span>
+          </div>
+        </div>
+        <!-- Drinks -->
+        <div class="menu-grid" id="drinks">
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Artisanal IPA</h4>
+              <p>Hoppy and refreshing, brewed locally.</p>
+            </div>
+            <span class="menu-price">$7.50</span>
+          </div>
+          <div class="menu-item-card">
+            <div class="menu-info">
+              <h4>Spanish Red - Rioja</h4>
+              <p>Full-bodied, oak-aged premium red wine.</p>
+            </div>
+            <span class="menu-price">$9.00 / glass</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center mt-5">
+        <a href="#booking" class="btn btn-primary scroll-reveal">Book a Table</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Section -->
+  <section id="booking" class="section bg-dark">
+    <div class="container">
+      <div class="booking-wrapper grid-2">
+        <div class="booking-info scroll-reveal">
+          <span class="section-tag">Reservations</span>
+          <h2>Secure Your Spot</h2>
+          <p>Join us for an unforgettable evening. We recommend booking at least 24 hours in advance for weekend
+            dinners.</p>
+          <div class="whatsapp-box mt-4">
+            <p>Need a quick response?</p>
+            <a href="https://wa.me/1234567890" class="btn-whatsapp">
+              <img src="https://cdn-icons-png.flaticon.com/512/124/124034.png" alt="WhatsApp">
+              Book via WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="booking-form-container scroll-reveal delay-1">
+          <form id="booking-form" class="custom-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label>Phone</label>
+                <input type="tel" name="phone" placeholder="+34 000 000 000" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label>Guests</label>
+                <input type="number" name="guests" min="1" max="20" value="2" required>
+              </div>
+              <div class="form-group">
+                <label>Date & Time</label>
+                <input type="datetime-local" name="datetime" required>
+              </div>
+            </div>
+            <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <div class="container grid-2">
+      <div class="contact-details scroll-reveal">
+        <span class="section-tag">Contact</span>
+        <h2>Visit Us</h2>
+        <div class="contact-item">
+          <h5>Location</h5>
+          <p>Calle Mayor 12, 28013 Madrid, Spain</p>
+        </div>
+        <div class="contact-item">
+          <h5>Opening Hours</h5>
+          <p>Tuesday - Thursday: 12:00 - 23:00</p>
+          <p>Friday - Sunday: 12:00 - 01:00</p>
+          <p>Monday: Closed</p>
+        </div>
+        <div class="contact-item">
+          <h5>Email</h5>
+          <p>info@elcanio.es</p>
+        </div>
+        <div class="social-icons">
+          <a href="#" class="social-link" title="Facebook">FB</a>
+          <a href="#" class="social-link" title="Instagram">IG</a>
+          <a href="#" class="social-link" title="Twitter">TW</a>
+        </div>
+      </div>
+      <div class="map-wrapper scroll-reveal delay-1">
+        <div class="map-container">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3037.6657276535194!2d-3.7051465241777254!3d40.41626085521404!2m3!1f0!2f0!3f0!3m2!1i1024!2i716!2h768!4f13.1!3m3!1m2!1s0xd42287e07a2e487%3A0x6bba3bc37d4468!2sPuerta%20del%20Sol!5e0!3m2!1sen!2ses!4v1700000000000!5m2!1sen!2ses"
+            width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-logo">EL CAÑÍO</div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#booking">Booking</a></li>
+        </ul>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cervecería El Cañío. All rights reserved.</p>
+        <p>Designed with passion for great food.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+</body>
+
+</html>
